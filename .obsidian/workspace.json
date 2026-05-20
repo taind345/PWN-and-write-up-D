@@ -1,0 +1,573 @@
+{
+  "main": {
+    "id": "1f537b8c587152b7",
+    "type": "split",
+    "children": [
+      {
+        "id": "387990551d2e8190",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d57251a861544fb0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "pwn college/linux lunarium/0-index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "0-index"
+            }
+          },
+          {
+            "id": "cd59016ae2918c54",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "exploit mẫu/Bof5-ret2shell+nopsled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bof5-ret2shell+nopsled"
+            }
+          },
+          {
+            "id": "39b549be3176eb22",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "exploit mẫu/ROPchain.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ROPchain"
+            }
+          },
+          {
+            "id": "22e53655b9fbedf8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "exploit mẫu/ROPchain.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ROPchain"
+            }
+          },
+          {
+            "id": "49d890d0e462be18",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "writeup/Bof3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bof3"
+            }
+          },
+          {
+            "id": "96a67de4772e10e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "writeup/Bof4.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bof4"
+            }
+          },
+          {
+            "id": "eaa65a9621adb977",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "writeup/Bof5.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bof5"
+            }
+          },
+          {
+            "id": "bf341a69af6a3688",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kiến thức cơ sở/căn bản.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "căn bản"
+            }
+          },
+          {
+            "id": "6b22aae994235fd8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kiến thức cơ sở/Stack lưu những gì.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Stack lưu những gì"
+            }
+          },
+          {
+            "id": "46a26d5e3f8945e2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kiến thức cơ sở/Hiểu về return trong stack.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hiểu về return trong stack"
+            }
+          },
+          {
+            "id": "9d1c1d231e308da6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kiến thức cơ sở/Rsp phải chia hết 16 (hỏi chấm).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Rsp phải chia hết 16 (hỏi chấm)"
+            }
+          },
+          {
+            "id": "8ea19798ee64e97b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kiến thức cơ sở/Stack level.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Stack level"
+            }
+          },
+          {
+            "id": "a92505665578d91f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kiến thức cơ sở/Vai trò của các thanh ghi.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Vai trò của các thanh ghi"
+            }
+          },
+          {
+            "id": "99e4ea4ae9edfb19",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kiến thức cơ sở/Heap.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Heap"
+            }
+          },
+          {
+            "id": "633b2acf959fec94",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kiến thức cơ sở/Giải ngố read, write.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Giải ngố read, write"
+            }
+          },
+          {
+            "id": "8fa02a2a4ef8b5e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tư duy/Debug động khác debug tĩnh.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Debug động khác debug tĩnh"
+            }
+          },
+          {
+            "id": "fb98e9fae97e58af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tư duy/Quy tắc lưu trong mem của một  chương trình.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Quy tắc lưu trong mem của một  chương trình"
+            }
+          },
+          {
+            "id": "2aa79dfe0be1bb7c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tư duy/Hiểu bộ nhớ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hiểu bộ nhớ"
+            }
+          },
+          {
+            "id": "4e84465964610288",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tư duy/Thứ tự chạy của chương trình.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Thứ tự chạy của chương trình"
+            }
+          },
+          {
+            "id": "2823df1efb3122c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tư duy/Hàm được nạp hết vào memory --} chạy.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hàm được nạp hết vào memory --} chạy"
+            }
+          },
+          {
+            "id": "9e0739f0a3438c64",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tư duy/Các quy trình khi dbg.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Các quy trình khi dbg"
+            }
+          },
+          {
+            "id": "e156503ee2991d6b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tư duy/IDA và gdb.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "IDA và gdb"
+            }
+          },
+          {
+            "id": "5c38e423a7d6e107",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tư duy/Partten create+search là gì.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Partten create+search là gì"
+            }
+          },
+          {
+            "id": "5b3b569cd4f7ed7b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tư duy/Tại sao dùng pattern search để tính offset tới buffer, thay vì tính thủ công  địa chỉ -địa chỉ buffer.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tại sao dùng pattern search để tính offset tới buffer, thay vì tính thủ công  địa chỉ -địa chỉ buffer"
+            }
+          },
+          {
+            "id": "2edfbb9ef8dc5f86",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "b0f5cf8b33e7633f",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "SQL injection/xác định số cột&kiểu dl.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "xác định số cột&kiểu dl"
+            }
+          }
+        ],
+        "currentTab": 24
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8c4d025fb0b10108",
+    "type": "split",
+    "children": [
+      {
+        "id": "a87c1c4c18145d89",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "35a67487ee4c9143",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byCreatedTimeReverse",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cf5c90a926f97676",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#sql",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7a1fbe2829098bfa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 280.5
+  },
+  "right": {
+    "id": "46d537e6b1c9f82a",
+    "type": "split",
+    "children": [
+      {
+        "id": "3808726dc222e10a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a423e747bb8287a2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of README"
+            }
+          },
+          {
+            "id": "5678013efca81752",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "SSRF/Blind SSRF là gì, kịch bản tấn công.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Blind SSRF là gì, kịch bản tấn công"
+            }
+          },
+          {
+            "id": "b011b4d6f8790a7f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "SSRF/Blind SSRF là gì, kịch bản tấn công.md",
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Blind SSRF là gì, kịch bản tấn công"
+            }
+          },
+          {
+            "id": "985d970d278cfbfc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 304.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "2edfbb9ef8dc5f86",
+  "lastOpenFiles": [
+    "tư duy/Tại sao dùng pattern search để tính offset tới buffer, thay vì tính thủ công  địa chỉ -địa chỉ buffer.md",
+    "README.md",
+    "tư duy/Partten create+search là gì.md",
+    "tư duy/IDA và gdb.md",
+    "tư duy/Các quy trình khi dbg.md",
+    "tư duy/Hàm được nạp hết vào memory --} chạy.md",
+    "0-asset/Pasted image 20260520211450.png",
+    "0-asset/Pasted image 20260520211425.png",
+    "tư duy/Thứ tự chạy của chương trình.md",
+    "tư duy/Hiểu bộ nhớ.md",
+    "0-asset/Pasted image 20260520210758.png",
+    "tư duy/Quy tắc lưu trong mem của một  chương trình.md",
+    "tư duy/Debug động khác debug tĩnh.md",
+    "Kiến thức cơ sở/thư viện pwn tool.md",
+    "tư duy",
+    "Kiến thức cơ sở/Giải ngố read, write.md",
+    "Kiến thức cơ sở/Heap.md",
+    "Kiến thức cơ sở/Vai trò của các thanh ghi.md",
+    "Kiến thức cơ sở/Stack level.md",
+    "Kiến thức cơ sở/Rsp phải chia hết 16 (hỏi chấm).md",
+    "0-asset/Pasted image 20260520205052.png",
+    "0-asset/Pasted image 20260520205026.png",
+    "0-asset/Pasted image 20260520204655.png",
+    "Kiến thức cơ sở/Hiểu về return trong stack.md",
+    "Kiến thức cơ sở/Stack lưu những gì.md",
+    "0-asset/Pasted image 20260520203932.png",
+    "Kiến thức cơ sở/căn bản.md",
+    "writeup/Bof6.md",
+    "Kiến thức cơ sở",
+    "0-asset/Pasted image 20260520203622.png",
+    "writeup/Bof5.md",
+    "0-asset/Pasted image 20260520203320.png",
+    "0-asset/Pasted image 20260520203301.png",
+    "writeup/Bof4.md",
+    "writeup/Bof3.md",
+    "0-asset",
+    "exploit mẫu/Leak libc.md",
+    "writeup",
+    "exploit mẫu/ROPchain.md",
+    "exploit mẫu/Ret2shellcode.md",
+    "exploit mẫu/Untitled",
+    "exploit mẫu",
+    "0_Excalidraw/font/font/Fz-Fragrant.otf",
+    "0_Excalidraw/font/font/Fz-Beatrice-Script.ttf",
+    "0_Excalidraw/font/font/Fz Bonestay.otf",
+    "0_Excalidraw/font/font/DFVN-Excalifont.ttf",
+    "red/Untitled.canvas",
+    "Untitled.canvas"
+  ]
+}

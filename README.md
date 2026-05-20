@@ -1,0 +1,1 @@
+dùng obsidian  && exclalidraw để đọc tốt hơn
